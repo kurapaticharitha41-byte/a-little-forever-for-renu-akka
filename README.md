@@ -1,2 +1,2 @@
-# a-little-forever-for-renu-akka
-A little forever — a farewell surprise website for Renu Akka
+# A-little-forever-for-renu-akka
+A little forever — a surprise website for Renu Akka
